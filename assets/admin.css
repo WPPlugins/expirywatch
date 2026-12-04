@@ -1,0 +1,236 @@
+/* ExpiryWatch admin. Loaded on ExpiryWatch screens only. */
+
+.expirywatch-wrap {
+	--expirywatch-ok: #00733a;
+	--expirywatch-ok-bg: #e5f5ec;
+	--expirywatch-warn: #8a5300;
+	--expirywatch-warn-bg: #fff4dc;
+	--expirywatch-crit: #b32d2e;
+	--expirywatch-crit-bg: #fcebeb;
+	--expirywatch-none: #50575e;
+	--expirywatch-none-bg: #f0f0f1;
+	--expirywatch-border: #dcdcde;
+	max-width: 1200px;
+}
+
+.expirywatch-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.expirywatch-title .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+}
+
+.expirywatch-tabs {
+	margin-bottom: 16px;
+}
+
+.expirywatch-notice {
+	margin: 12px 0;
+}
+
+.expirywatch-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.expirywatch-card {
+	background: #fff;
+	border: 1px solid var(--expirywatch-border);
+	border-radius: 6px;
+	padding: 16px 20px;
+	margin: 16px 0;
+}
+
+.expirywatch-grid .expirywatch-card {
+	margin: 0;
+}
+
+.expirywatch-card h2 {
+	margin: 0 0 12px;
+	font-size: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.expirywatch-card--critical {
+	border-color: var(--expirywatch-crit);
+	box-shadow: inset 4px 0 0 var(--expirywatch-crit);
+}
+
+.expirywatch-card--tip {
+	background: #f6f7f7;
+}
+
+.expirywatch-count {
+	background: var(--expirywatch-none-bg);
+	border-radius: 10px;
+	padding: 1px 9px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.expirywatch-list {
+	margin: 0;
+}
+
+.expirywatch-list li {
+	margin: 0 0 8px;
+	line-height: 1.6;
+}
+
+.expirywatch-muted {
+	color: #646970;
+}
+
+.expirywatch-error {
+	color: var(--expirywatch-crit);
+}
+
+.expirywatch-intro {
+	margin: 12px 0 16px;
+}
+
+.expirywatch-badge {
+	display: inline-block;
+	border-radius: 3px;
+	padding: 1px 8px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.7;
+	white-space: nowrap;
+}
+
+.expirywatch-badge--ok {
+	color: var(--expirywatch-ok);
+	background: var(--expirywatch-ok-bg);
+}
+
+.expirywatch-badge--warning {
+	color: var(--expirywatch-warn);
+	background: var(--expirywatch-warn-bg);
+}
+
+.expirywatch-badge--critical {
+	color: var(--expirywatch-crit);
+	background: var(--expirywatch-crit-bg);
+}
+
+.expirywatch-badge--not-checked {
+	color: var(--expirywatch-none);
+	background: var(--expirywatch-none-bg);
+}
+
+.expirywatch-kv {
+	border-collapse: collapse;
+	margin: 8px 0 12px;
+}
+
+.expirywatch-kv th,
+.expirywatch-kv td {
+	text-align: left;
+	padding: 3px 12px 3px 0;
+	vertical-align: top;
+}
+
+.expirywatch-kv th {
+	font-weight: 400;
+	color: #646970;
+}
+
+.expirywatch-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.expirywatch-inline-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.expirywatch-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.expirywatch-toolbar .subsubsub {
+	margin: 0 0 0 auto;
+}
+
+.expirywatch-table td {
+	vertical-align: top;
+}
+
+.expirywatch-row-actions a {
+	display: inline-block;
+	margin-right: 10px;
+}
+
+.expirywatch-row-actions .expirywatch-delete {
+	color: var(--expirywatch-crit);
+}
+
+.expirywatch-empty {
+	background: #fff;
+	border: 1px dashed var(--expirywatch-border);
+	border-radius: 6px;
+	padding: 24px;
+	max-width: 720px;
+}
+
+.expirywatch-code {
+	background: #f6f7f7;
+	border: 1px solid var(--expirywatch-border);
+	border-radius: 4px;
+	padding: 8px 12px;
+	overflow-x: auto;
+	white-space: pre;
+	font-size: 12px;
+}
+
+.expirywatch-details {
+	margin-top: 8px;
+}
+
+.expirywatch-details summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.expirywatch-inline {
+	margin-left: 12px;
+}
+
+.expirywatch-features li {
+	margin-bottom: 8px;
+}
+
+.expirywatch-hidden {
+	display: none !important;
+}
+
+@media (max-width: 782px) {
+	.expirywatch-toolbar .subsubsub {
+		margin-left: 0;
+		width: 100%;
+	}
+
+	.expirywatch-register thead {
+		display: none;
+	}
+
+	.expirywatch-register td {
+		display: block;
+	}
+}
